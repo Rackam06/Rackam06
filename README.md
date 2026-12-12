@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Wail Ameur 👋
+# Hello There, I'm Wail Ameur 👋
 
 **Data Scientist · FinTech & RegTech Engineer · Full-Stack AI Builder**
 
