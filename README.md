@@ -7,9 +7,6 @@
 Double MSc Graduate in **Data Science & FinTech** (University of Rennes & University of Trento) currently based in **Canada** 🇨🇦  
 Building large-scale predictive ML pipelines, B2B intelligence systems, and full-stack AI applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-wailameur.com-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.wailameur.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wail%20Ameur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wail-ameur)
-
 </div>
 
 ---
